@@ -1,3 +1,7 @@
+> **Lab demonstration — not production.** Synthetic crowd dashboard; no real monitoring or identification. Backend-independent demonstration UI: existing frontend uses local synthetic data; any separately supplied backend is a separate prototype. Original conceptual claims and benchmark figures below are unverified. [Engineering audit and limitations](docs/LABS_AUDIT.md).
+
+**Frontend local preview:** `cd code/frontend && npm install && npm run dev` (sample data only).
+
 # SafeZone - Crowd Anomaly Detection System
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
